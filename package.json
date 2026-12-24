@@ -1,0 +1,29 @@
+{
+ "name": "popshelf",
+ "private": true,
+ "version": "0.9.7",
+ "type": "module",
+ "scripts": {
+  "demo": "node build.mjs",
+  "test": "node --test tests/catalog093.test.mjs tests/shops092.test.mjs tests/features090.test.mjs tests/model.test.mjs tests/collection.test.mjs tests/sqlite-android.test.mjs tests/shelf.test.mjs && node tests/archive039-migration.mjs && node tests/checkin049.mjs && node tests/shelf-import049.mjs && node tests/art050.mjs && node tests/photos049.mjs",
+  "test:ui": "node build.mjs --test-ui",
+  "build": "node build.mjs --native",
+  "sync:android": "npm run build && node android.mjs && cap sync android",
+  "android": "npm run sync:android && cap open android",
+  "apk:windows": "node windows.mjs"
+ },
+ "dependencies": {
+  "@capacitor-community/sqlite": "8.1.1",
+  "@capacitor/android": "^8.0.0",
+  "@capacitor/app": "^8.0.0",
+  "@capacitor/core": "^8.0.0",
+  "@capacitor/filesystem": "^8.0.0",
+  "@capacitor/preferences": "^8.0.0",
+  "@capacitor/share": "^8.0.0"
+ },
+ "devDependencies": {
+  "@capacitor/cli": "^8.0.0",
+  "esbuild": "^0.27.0",
+  "jszip": "3.10.2"
+ }
+}

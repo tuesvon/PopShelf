@@ -1,0 +1,60 @@
+{
+  "format": "popshelf.review.1",
+  "revision": 1,
+  "rows": [
+    {
+      "key": "dabf7a70f27a069ae30f32",
+      "code": "6958652300051",
+      "grams": 110,
+      "market": "China",
+      "label": "Китай · нори и палочки",
+      "en": "China · Nori and chopsticks",
+      "source": "package-label:6958652300051"
+    },
+    {
+      "key": "dcn-cheeeeeese-three-layer",
+      "code": "6958652300068",
+      "grams": 110,
+      "market": "China",
+      "label": "Китай · три слоя сыра",
+      "en": "China · 3 Layer Flavor",
+      "source": "package-label:6958652300068"
+    },
+    {
+      "key": "dae8565ff62375470b872f",
+      "code": "5053990182480",
+      "grams": 165,
+      "market": "Russia",
+      "label": "Лимитированная серия · фейерверки",
+      "en": "Limited edition · Fireworks",
+      "source": "package-label:5053990182480"
+    },
+    {
+      "key": "dcream-cheese-herbs-paper-bottom",
+      "code": "5053990182862",
+      "grams": 165,
+      "market": "",
+      "label": "Бумажное дно · DE/FR",
+      "en": "Paper-based bottom · DE/FR",
+      "source": "package-label:5053990182862"
+    },
+    {
+      "key": "dkick-hauntin-glow",
+      "code": "5053990175826",
+      "grams": 160,
+      "market": "Russia",
+      "label": "Светящиеся привидения",
+      "en": "Hauntin’ · Glow in the dark",
+      "source": "package-label:5053990175826"
+    },
+    {
+      "key": "dribs-hot-pink-flame",
+      "code": "5053990175949",
+      "grams": 160,
+      "market": "Russia",
+      "label": "Розовое пламя",
+      "en": "Smokin’ · Pink Flame",
+      "source": "package-label:5053990175949"
+    }
+  ]
+}
